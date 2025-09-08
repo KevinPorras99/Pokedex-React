@@ -1,0 +1,5 @@
+{
+  "name": "React Pokédex",
+  "description": "A modern and visually appealing Pokédex application built with React and Tailwind CSS, allowing users to browse, search, and view detailed information about the first 151 Pokémon.",
+  "requestFramePermissions": []
+}
